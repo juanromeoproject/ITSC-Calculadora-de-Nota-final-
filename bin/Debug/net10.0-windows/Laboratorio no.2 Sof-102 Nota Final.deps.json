@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Laboratorio no.2 Sof-102 Nota Final/1.0.0": {
+        "runtime": {
+          "Laboratorio no.2 Sof-102 Nota Final.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Laboratorio no.2 Sof-102 Nota Final/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,17 @@
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\bin\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.exe
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\bin\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.deps.json
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\bin\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.runtimeconfig.json
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\bin\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.dll
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\bin\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.pdb
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio_no._2_Sof_102_Nota_Final.Form1.resources
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.csproj.GenerateResource.cache
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.AssemblyInfoInputs.cache
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.AssemblyInfo.cs
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.csproj.CoreCompileInputs.cache
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.dll
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\refint\Laboratorio no.2 Sof-102 Nota Final.dll
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.pdb
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio no.2 Sof-102 Nota Final.genruntimeconfig.cache
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\ref\Laboratorio no.2 Sof-102 Nota Final.dll
+D:\Tareas Gererales\Programacion orientada a objetos\Laboratorio no.2 Sof-102 Nota Final\Laboratorio no.2 Sof-102 Nota Final\obj\Debug\net10.0-windows\Laboratorio_no._2_Sof_102_Nota_Final.Properties.Resources.resources
